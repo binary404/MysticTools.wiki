@@ -22,4 +22,7 @@ Tree chopper is found on axes. When you break a wood block the rest of the tree 
 Vortex is found on swords. When hitting a mob with a vortex sword mobs in a large area around will be pulled in and will be damaged a bit.
 
 
+Arc is found on swords. Upon hitting a mob with a arc sword nearby entities will also be damaged.
+
+
 Xray is found on pickaxes. When right clicking ores near by will be highlighted.
